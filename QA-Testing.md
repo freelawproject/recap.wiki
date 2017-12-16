@@ -21,6 +21,8 @@ This document lists a variety of manual tests that should be performed to ensure
 
 ## Checking for documents
 
+1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
+
 1. Go [here][docket report] while logged in. Do you see a notification about the docket being available? - Yes.
 
 1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
@@ -31,11 +33,9 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Click attachment 3 to go to the receipt page. Do you see the notification that the document is available? - Yes.
 
-1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
-
 1. Return to [the docket report page][docket report], then click the link to go to CourtListener for the docket. Does the link work? - Yes 
 
-1. Find the "Buy on PACER" link for any document and click it to return to PACER. Click through the warning page. On the receipt page, do you see a notification that the item is available for free on RECAP? - Yes.
+1. Find the "Buy on PACER" link for a document that is already in the RECAP Archive and click it to return to PACER. Click through the warning page. On the receipt page, do you see a notification that the item is available for free on RECAP? - Yes.
 
 1. Configure your RECAP options to use Internet Archive style links, then click the "View Document" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
 
@@ -43,7 +43,12 @@ This document lists a variety of manual tests that should be performed to ensure
 
     Is it? - Yes.
 
-1. Click [this link][show_doc], click through the warning, select attachment 1, then click the "View Document" button. In the upper left corner there is a "Save as" link that should look like:
+1. Click [this link][show_doc], click through the warning:
+
+    - Do you see the [R] icon for the documents? - Yes
+    - Do you see a notification that the page was uploaded to the RECAP Archive? - Yes
+
+1. Select attachment 1 and click the "View Document" button. In the upper left corner there is a "Save as" link that should look like:
 
         Save as gov.uscourts.cand.265908.8.1.pdf
 
