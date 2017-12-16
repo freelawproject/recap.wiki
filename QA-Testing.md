@@ -6,7 +6,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
 ## Icon and notifications
 
-1. Is the icon gray when at a non-pacer site? Yes.
+1. Is the icon gray when at a non-pacer site like Google.com? Yes.
 
 1. Is the icon blue when on a PACER site? Yes.
 
@@ -17,6 +17,37 @@ This document lists a variety of manual tests that should be performed to ensure
 1. If you disable receipts in your PACER options, do you get a warning icon and message?
 
 1. If you use the options to temporarily disable RECAP, do you get the X'ed out icon immediately? (This is currently broken until you switch tabs)
+
+
+## Checking for documents
+
+1. Go [here][docket report] while logged in. Do you see a notification about the docket being available? - Yes.
+
+1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
+
+    - Can you click the icons to download the document from CourtListener?
+
+1. Click the number "1" to go to the attachment page. Do you see the [R] icons again? - Yes.
+
+1. Click attachment 3 to go to the receipt page. Do you see the notification that the document is available? - Yes.
+
+1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
+
+1. Return to [the docket report page][docket report], then click the link to go to CourtListener for the docket. Does the link work? - Yes 
+
+1. Find the "Buy on PACER" link for any document and click it to return to PACER. Click through the warning page. On the receipt page, do you see a notification that the item is available for free on RECAP? - Yes.
+
+1. Configure your RECAP options to use Internet Archive style links, then click the "View Document" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
+
+        Save as gov.uscourts.dcd.178502.2.0.pdf
+
+    Is it? - Yes.
+
+1. Click [this link][show_doc], click through the warning, select attachment 1, then click the "View Document" button. In the upper left corner there is a "Save as" link that should look like:
+
+        Save as gov.uscourts.cand.265908.8.1.pdf
+
+   Does it? - Yes.
 
 
 ## Uploads
@@ -53,37 +84,6 @@ Test if things are uploaded:
 1. Run the report again to show the same documents as before. Do you see [R] icons? - Yes
 
 1. Return again to CourtListener page for the docket and click a "Buy on PACER" link. Click through the warning page, then buy the document. Does it appear in CourtListener if you refresh the page? - Yes
-
-
-## Checking for documents
-
-1. Go [here][docket report] while logged in. Do you see a notification about the docket being available? - Yes.
-
-1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
-
-    - Can you click the icons to download the document from CourtListener?
-
-1. Click the number "1" to go to the attachment page. Do you see the [R] icons again? - Yes.
-
-1. Click attachment 3 to go to the receipt page. Do you see the notification that the document is available? - Yes.
-
-1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
-
-1. Return to [the docket report page][docket report], then click the link to go to CourtListener for the docket. Does the link work? - Yes 
-
-1. Find the "Buy on PACER" link for any document and click it to return to PACER. Click through the warning page. On the receipt page, do you see a notification that the item is available for free on RECAP? - Yes.
-
-1. Configure your RECAP options to use Internet Archive style links, then click the "View Document" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
-
-        Save as gov.uscourts.dcd.178502.2.0.pdf
-
-    Is it? - Yes.
-
-1. Click [this link][show_doc], click through the warning, select attachment 1, then click the "View Document" button. In the upper left corner there is a "Save as" link that should look like:
-
-        Save as gov.uscourts.cand.265908.8.1.pdf
-
-   Does it? - Yes.
 
 [ca9]: https://ecf.ca9.uscourts.gov/
 [docket report]: https://ecf.dcd.uscourts.gov/cgi-bin/DktRpt.pl?178502
