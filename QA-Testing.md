@@ -1,4 +1,6 @@
-This document lists a variety of manual tests that should be performed to ensure that we do not encounter and regressions when releasing new versions of the RECAP Extensions. In general, these tests should be run on both the Firefox and Chrome browsers. We are seeking a contributor that can automate these tests using selenium.
+# Background
+
+This document lists a variety of manual tests that should be performed to ensure that we do not encounter regressions when releasing new versions of the RECAP Extensions. In general, these tests should be run on both the Firefox and Chrome browsers. We are seeking a contributor that can automate these tests using selenium.
 
 # Tests
 
@@ -19,21 +21,70 @@ This document lists a variety of manual tests that should be performed to ensure
 
 ## Uploads
 
-1. Does a docket upload with good data?
+These steps require that you find a new docket that has not yet been sent to CourtListener. This can take some trial and error, but here's the general process:
 
-1. Does the attachment page upload with good data?
+1. Go to https://ecf.cand.uscourts.gov/cgi-bin/iquery.pl
+1. Search for the last name "Smith", and limit it to a filed date in the last month.
+1. Pick a case, then click Docket Report. Hopefully at this stage you won't see a notification that it's available in RECAP. If you do, back up and try a different one. 
 
-1. Does a PDF upload with good data?
+Once you have a new case, take note of the URL for the docket report page. In my case, it's:
+
+https://ecf.cand.uscourts.gov/cgi-bin/DktRpt.pl?320338
+
+Then, buy some data:
+
+1. Filter to documents 1 to 5 or so, and load the docket. 
+1. Select a document, preferably one with attachments.
+1. From the attachment page, select a document with few pages.
+1. From the receipt page, purchase the document.
+
+Test if things are uploaded:
+
+1. Return to the URL you noted above. Does it now show as available? - Yes.
+
+1. Click the link in the notice from RECAP in order to open the item in CourtListener. 
+    - Does the page look OK, containing all of the content you purchased? - Yes
+    - Is the document you purchased show up as available in CourtListener? - Yes
+    - Do you see short descriptions of items as parsed from the attachment page? - Yes
+    - If you click its link to view it's HTML page in CourtListener, is the text extracted properly into the page? - Yes (note that you may see OCR artifacts)
+
+1. Press the "View on PACER" link on CourtListener to return to the item on PACER. Does this work? - Yes
+
+1. Run the report again to show the same documents as before. Do you see [R] icons? - Yes
+
+1. Return again to CourtListener page for the docket and click a "Buy on PACER" link. Click through the warning page, then buy the document. Does it appear in CourtListener if you refresh the page? - Yes
 
 
 ## Checking for documents
 
-1. Do you see a notification on the following pages that a document is available in the RECAP Archive:
+1. Go [here][docket report] while logged in. Do you see a notification about the docket being available? - Yes.
 
- - https://ecf.dcd.uscourts.gov/cgi-bin/DktRpt.pl?178502
+1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
 
-1. Is there any notification about available documents on [this page when you're logged out][docket]. 
+    - Can you click the icons to download the document from CourtListener?
 
+1. Click the number "1" to go to the attachment page. Do you see the [R] icons again? - Yes.
 
+1. Click attachment 3 to go to the receipt page. Do you see the notification that the document is available? - Yes.
+
+1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
+
+1. Return to [the docket report page][docket report], then click the link to go to CourtListener for the docket. Does the link work? - Yes 
+
+1. Find the "Buy on PACER" link for any document and click it to return to PACER. Click through the warning page. On the receipt page, do you see a notification that the item is available for free on RECAP? - Yes.
+
+1. Configure your RECAP options to use Internet Archive style links, then click the "View Document" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
+
+        Save as gov.uscourts.dcd.178502.2.0.pdf
+
+    Is it? - Yes.
+
+1. Click [this link][show_doc], click through the warning, select attachment 1, then click the "View Document" button. In the upper left corner there is a "Save as" link that should look like:
+
+        Save as gov.uscourts.cand.265908.8.1.pdf
+
+   Does it? - Yes.
 
 [ca9]: https://ecf.ca9.uscourts.gov/
+[docket report]: https://ecf.dcd.uscourts.gov/cgi-bin/DktRpt.pl?178502
+[show_doc]: http://ecf.cand.uscourts.gov/cgi-bin/show_doc.pl?caseid=265908&de_seq_num=79&dm_id=9601421&doc_num=8
