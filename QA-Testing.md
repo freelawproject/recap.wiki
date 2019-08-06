@@ -14,7 +14,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Is there a warning when you're on [an appellate PACER website][ca9] in both the icon and in the icon mouseover? Yes.
 
-1. If you disable receipts in your PACER options, do you get a warning icon and message?
+1. If you disable receipts in your PACER options, do you get a warning icon and message? Yes, after log out and log into district site (this resets the cookie for this preference, ugh).
 
 1. If you use the options to temporarily disable RECAP, do you get the X'ed out icon immediately? (This is currently broken until you switch tabs)
 
