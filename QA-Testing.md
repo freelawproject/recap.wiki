@@ -59,7 +59,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
 These steps require that you find a new docket that has not yet been sent to CourtListener. This can take some trial and error, but here's the general process:
 
-1. Go to https://ecf.cand.uscourts.gov/cgi-bin/iquery.pl
+1. Go to https://ecf.caed.uscourts.gov/cgi-bin/iquery.pl (note that this needs to be a court without RSS)
 1. Search for the last name "Smith", and limit it to a filed date in the last month.
 1. Pick a case, then click Docket Report. Hopefully at this stage you won't see a notification that it's available in RECAP. If you do, back up and try a different one. 
 
