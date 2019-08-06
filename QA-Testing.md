@@ -90,6 +90,15 @@ Test if things are uploaded:
 
 1. Return again to CourtListener page for the docket and click a "Buy on PACER" link. Click through the warning page, then buy the document. Does it appear in CourtListener if you refresh the page? - Yes
 
+## MISC
+
+1. Can we get things from GAND, where they have a weird `window.location` [bug][gand]? Try to get a document from this case:
+
+    https://www.courtlistener.com/docket/6139924/curling-v-raffensperger/
+
+    Does it work?
+
 [ca9]: https://ecf.ca9.uscourts.gov/
 [docket report]: https://ecf.dcd.uscourts.gov/cgi-bin/DktRpt.pl?178502
 [show_doc]: http://ecf.cand.uscourts.gov/cgi-bin/show_doc.pl?caseid=265908&de_seq_num=79&dm_id=9601421&doc_num=8
+[gand]: https://github.com/freelawproject/recap/issues/277
