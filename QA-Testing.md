@@ -91,6 +91,15 @@ Test if things are uploaded:
 
 1. Return again to CourtListener page for the docket and click a "Buy on PACER" link. Click through the warning page, then buy the document. Does it appear in CourtListener if you refresh the page? - Yes
 
+1. Pull up a document in PACER that has attachments, and purchase the zip. 
+
+    - Does the zip get fully uploaded and incorporated into CL? - Yes.
+    - Does the zip have a good filename when you download it, and have contents like you'd expect? - Yes.
+
+## Interstitial mega docket page
+
+1. Load [this URL for a mega docket](https://ecf.nyed.uscourts.gov/cgi-bin/DktRpt.pl?168831) and then request the complete docket minus parties (this should cost a dime). You should see a page that asks for you to not purchase the whole thing. Click to purchase the most recent week. Do you see an upload notification for the docket? - Yes
+
 ## MISC
 
 1. Can we get things from GAND, where they have a weird `window.location` [bug][gand]? Try to get a document from this case:
