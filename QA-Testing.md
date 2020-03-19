@@ -42,6 +42,7 @@ This document lists a variety of manual tests that should be performed to ensure
         Save as gov.uscourts.dcd.178502.2.0.pdf
 
     Is it? - Yes.
+    Is it missing the case ID? No.
 
 1. Click [this link][show_doc], click through the warning:
 
