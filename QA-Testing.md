@@ -23,11 +23,12 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
 
-1. Go [here][docket report] while logged in. Do you see a notification about the docket being available? - Yes.
+1. Go [here][docket report] while logged in. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
 
 1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
 
-    - Can you click the icons to download the document from CourtListener?
+    - Can you click the icons to download the document from CourtListener? - Yes.
+    - Do you see the alert creation link at the top of the docket? - Yes.
 
 1. Click the number "1" to go to the attachment page. Do you see the [R] icons again? - Yes.
 
