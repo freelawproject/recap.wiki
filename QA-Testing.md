@@ -23,7 +23,22 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
 
-1. Go [here][docket report] while logged in. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
+1. There are two different pages to request documents related to a docket:
+     
+    1. Docket report with a search bar
+       
+         1. Go [here](https://ecf.dcd.uscourts.gov/cgi-bin/DktRpt.pl) while logged in.  Do you see a case number in the first input of the page?
+    
+               - **Yes**. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
+               - **No**. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
+
+         1. Fill the first input with the following case number: `16-cv-00745` and click the search button. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
+
+         1. Remove the last two characters of the text in the first input of the form. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
+
+      1. Docket report without a search bar
+
+         1. Go [here][docket report] while logged in. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
 
 1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
 
@@ -55,7 +70,6 @@ This document lists a variety of manual tests that should be performed to ensure
         Save as gov.uscourts.cand.265908.8.1.pdf
 
    Does it? - Yes.
-
 
 ## Uploads
 
