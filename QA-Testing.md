@@ -32,7 +32,7 @@ This document lists a variety of manual tests that should be performed to ensure
                - **Yes**. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
                - **No**. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
 
-         1. Fill the first input with the following case number: `16-cv-00745` and click the search button. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
+         1. Fill the first input with the following case number: `16-cv-00745` and click the 'Find this Case' button. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
 
          1. Remove the last two characters of the text in the first input of the form. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
 
