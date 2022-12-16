@@ -87,7 +87,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
     1. Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket? Yes & Yes & Yes.
 
-1. Click the document number "1" to go to the attachment page. Do you get a notification saying the attachment page was uploaded to the RECAP Archive? - Yes.
+1. Click document number "1" to go to the attachment page. Did you get a notification saying the attachment page was uploaded to the RECAP Archive? - Yes.
 
 ## Uploads
 
