@@ -23,7 +23,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
 
-### In district court PACER
+### For District Court PACER
 
 1. There are two different pages to request documents related to a docket:
      
@@ -73,7 +73,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
    Does it? - Yes.
 
-### In Appellate court PACER
+### For Appellate Court PACER
 
 1. Go [here][appellate general docket] while logged in and search for case '20-15029'.
 
