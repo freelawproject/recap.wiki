@@ -23,6 +23,8 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
 
+### In district court PACER
+
 1. There are two different pages to request documents related to a docket:
      
     1. Docket report with a search bar
@@ -70,6 +72,22 @@ This document lists a variety of manual tests that should be performed to ensure
         Save as gov.uscourts.cand.265908.8.1.pdf
 
    Does it? - Yes.
+
+### In Appellate court PACER
+
+1. Go [here][appellate general docket] while logged in and search for case '20-15029'.
+
+1. Click on Case No.(20-15029) to get Case Summary
+
+1. Do you see a button at the top of the page? Yes.
+
+    1. Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket? Yes & Yes & Yes.
+
+1. Use the `full docket` button to list all the documents related to this docket. After creating the full docket report. Do you see a button at the top of the page? Yes.
+
+    1. Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket? Yes & Yes & Yes.
+
+1. Click the document number "1" to go to the attachment page. Do you get a notification saying the attachment page was uploaded to the RECAP Archive? - Yes.
 
 ## Uploads
 
@@ -125,5 +143,6 @@ Test if things are uploaded:
 
 [ca9]: https://ecf.ca9.uscourts.gov/
 [docket report]: https://ecf.dcd.uscourts.gov/cgi-bin/DktRpt.pl?178502
+[appellate general docket]: https://ecf.ca9.uscourts.gov/n/beam/servlet/TransportRoom?servlet=CaseSearch.jsp
 [show_doc]: http://ecf.cand.uscourts.gov/cgi-bin/show_doc.pl?caseid=265908&de_seq_num=79&dm_id=9601421&doc_num=8
 [gand]: https://github.com/freelawproject/recap/issues/277
