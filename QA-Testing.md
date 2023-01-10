@@ -84,19 +84,54 @@ This document lists a variety of manual tests that should be performed to ensure
 
 ### For Appellate Court PACER
 
-1. Go [here][appellate general docket] while logged in and search for case '20-15029'.
+1. Go [here][appellate general docket] while logged in, do you have permission to file a document?
+
+  - Yes. do you see a link advertising @recap email? Yes.
+  - No. do you see a link advertising @recap email? No.
+
+1. Search for case '20-15019'.
+
+1. Do you see a link to create an alert? - Yes.
+
+1. Do you see an [R] icon next to the Case Number? - Yes.
+
+   -  Click the link to go to CourtListener for the docket. Does the link work? - Yes 
+
+1. Do you see an [R] icon next to the Originating Case Number? - Yes.
+
+   - Click the link to go to CourtListener for the Originating docket. Does the link work? - Yes
 
 1. Click on Case No.(20-15029) to get Case Summary
 
 1. Do you see a button at the top of the page? Yes.
 
-    1. Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket? Yes & Yes & Yes.
+    - Do you see a notification that the page was uploaded to the RECAP Archive? - Yes.
+    - Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket ④ refresh RECAP links? Yes & Yes & Yes & Yes.
+
+1. Click the ③ view this docket option to go to CourtListener for the Docket. Does the link work? - Yes.
+
+1. Click the ④ refresh RECAP links option. were the [R] icons removed from the page? did a spinner appear next to the button? Yes & Yes.
+
+   - Did the [R] icons appear after a few seconds? Yes.
 
 1. Use the `full docket` button to list all the documents related to this docket. After creating the full docket report. Do you see a button at the top of the page? Yes.
 
-    1. Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket? Yes & Yes & Yes.
+    1. Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket ④ refresh RECAP links? Yes & Yes & Yes & Yes.
 
 1. Click document number "1" to go to the attachment page. Did you get a notification saying the attachment page was uploaded to the RECAP Archive? - Yes.
+
+1. Click attachment 1 to go to the receipt page. Do you see the notification that the document is available? - Yes.
+
+1. Go [here](https://www.courtlistener.com/docket/66624578/the-bank-of-new-york-mellon-v-sfr-investments-pool-1-llc/) and find the "Buy on PACER" link for a document that is already in the RECAP Archive and click it to return to PACER. Do you see a notification that the item is available for free on RECAP? - Yes.
+
+1. Configure your RECAP options to use Internet Archive style links, then click the "Accept Charges and Retrieve" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
+
+```
+Save as gov.uscourts.ca9.318547.18.0.pdf
+```
+    Is it? - Yes. 
+    Is it missing the case ID? No.
+
 
 ## Uploads
 
