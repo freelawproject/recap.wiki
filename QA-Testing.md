@@ -12,12 +12,13 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. If you switch from the PACER website, where you have a blue icon, to another website, does it go back and forth from blue to gray and back? Yes.
 
-1. Is there a warning when you're on [an appellate PACER website][ca9] in both the icon and in the icon mouseover? Yes.
+1. Is there a warning when you're on [an appellate PACER website][ca9] in both the icon and in the icon mouseover? No.
 
 1. If you disable receipts in your PACER options, do you get a warning icon and message? Yes, after log out and log into district site (this resets the cookie for this preference, ugh).
 
 1. If you use the options to temporarily disable RECAP, do you get the X'ed out icon immediately? (This is currently broken until you switch tabs)
 
+1. If you click the extension's icon, are there two buttons with icons at the bottom right of the popup? Yes.
 
 ## Checking for documents
 
@@ -34,7 +35,7 @@ This document lists a variety of manual tests that should be performed to ensure
                - **Yes**. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
                - **No**. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
 
-         1. Fill the first input with the following case number: `16-cv-00745` and click the 'Find this Case' button. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
+         1. Fill in the first input with the following case number: `16-cv-00745` and click the 'Find this Case' button. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
 
          1. Remove the last two characters of the text in the first input of the form. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
 
