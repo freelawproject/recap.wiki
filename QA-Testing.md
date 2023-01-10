@@ -43,7 +43,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
          1. Go [here][docket report] while logged in. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
 
-1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
+1. Filter from document 1 to document 1 and exclude parties(uncheck **Parties and counsel** in the form), and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
 
     - Can you click the icons to download the document from CourtListener? - Yes.
     - Do you see the RECAP actions button on the docket? - Yes.
@@ -125,7 +125,7 @@ Test if things are uploaded:
     - Does the page look OK, containing all of the content you purchased? - Yes
     - Is the document you purchased show up as available in CourtListener? - Yes
     - Do you see short descriptions of items as parsed from the attachment page? - Yes
-    - If you click its link to view it's HTML page in CourtListener, is the text extracted properly into the page? - Yes (note that you may see OCR artifacts)
+    - If you click its link to view its HTML page in CourtListener, is the text extracted properly into the page? - Yes (note that you may see OCR artifacts)
 
 1. Press the "View on PACER" link on CourtListener to return to the item on PACER. Does this work? - Yes
 
