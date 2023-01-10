@@ -16,7 +16,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. If you disable receipts in your PACER options, do you get a warning icon and message? Yes, after log out and log into district site (this resets the cookie for this preference, ugh).
 
-1. If you use the options to temporarily disable RECAP, do you get the X'ed out icon immediately? (This is currently broken until you switch tabs)
+1. If you use the options to temporarily disable RECAP, do you get the X'ed out icon immediately? Yes.
 
 1. If you click the extension's icon, are there two buttons with icons at the bottom right of the popup? Yes.
 
