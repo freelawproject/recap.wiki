@@ -46,7 +46,15 @@ This document lists a variety of manual tests that should be performed to ensure
 1. Filter to document 1 to document 1, and submit the form. You should see the docket page. On the docket page, do you see [R] icons for all of the documents and attachments? - Yes
 
     - Can you click the icons to download the document from CourtListener? - Yes.
-    - Do you see the RECAP actions button at the top of the docket? - Yes.
+    - Do you see the RECAP actions button on the docket? - Yes.
+
+1. Click the RECAP actions button. Do you see the following options: ① create alert ② search this docket ③ view this docket ④ refresh RECAP links? Yes & Yes & Yes & Yes.
+
+1. Click the ③ view this docket option. Does the link work? - Yes.
+
+1. Click the ④ refresh RECAP links option. were the [R] icons removed from the page? did a spinner appear next to the button? Yes & Yes.
+
+    - Did the [R] icons appear after a few seconds? Yes.
 
 1. Click the number "1" to go to the attachment page. Do you see the [R] icons again? - Yes.
 
