@@ -126,9 +126,8 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Configure your RECAP options to use Internet Archive style links, then click the "Accept Charges and Retrieve" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
 
-```
-Save as gov.uscourts.ca9.318547.18.0.pdf
-```
+               Save as gov.uscourts.ca9.318547.18.0.pdf
+    
     Is it? - Yes. 
     Is it missing the case ID? No.
 
