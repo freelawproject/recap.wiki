@@ -35,7 +35,9 @@ This document lists a variety of manual tests that should be performed to ensure
                - **Yes**. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
                - **No**. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
 
-         1. Fill in the first input with the following case number: `16-cv-00745` and click the 'Find this Case' button. Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
+         1. Fill in the first input with the following case number: `16-cv-00745` and click the 'Find this Case' button. Do you see a button with the [R] icon next to the date inputs and links about ① the docket being available and ② to create an alert? - Yes, Yes & Yes.
+
+         1. Click the [R] button. Are the "Parties and Counsel" and "Terminated Parties." checkboxes unchecked? Yes. Is the first date input filled with a date? Yes. 
 
          1. Remove the last two characters of the text in the first input of the form. Do you see a link about ① the docket being available and ② to create an alert? - No & No.
 
