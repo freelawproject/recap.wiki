@@ -124,6 +124,8 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Click attachment 1 to go to the receipt page. Do you see the notification that the document is available? - Yes.
 
+1. Go [here](https://ecf.ca5.uscourts.gov/n/beam/servlet/TransportRoom?servlet=DocketReportFilter.jsp&caseNum=23-10362). Do you see a link about ① the docket being available and ② to create an alert? - Yes & Yes.
+
 1. Go [here](https://www.courtlistener.com/docket/66624578/the-bank-of-new-york-mellon-v-sfr-investments-pool-1-llc/) and find the "Buy on PACER" link for a document that is already in the RECAP Archive and click it to return to PACER. Do you see a notification that the item is available for free on RECAP? - Yes.
 
 1. Configure your RECAP options to use Internet Archive style links, then click the "Accept Charges and Retrieve" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
