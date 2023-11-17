@@ -175,6 +175,7 @@ Test if things are uploaded:
 
     - Does the zip get fully uploaded and incorporated into CL? - Yes.
     - Does the zip have a good filename when you download it, and have contents like you'd expect? - Yes.
+    - Does a loading message with a spinner appear next at the bottom of the page? - Yes. 
 
 ## Interstitial mega docket page
 
