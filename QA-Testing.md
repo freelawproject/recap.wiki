@@ -143,6 +143,41 @@ This document lists a variety of manual tests that should be performed to ensure
     Is it? - Yes. 
     Is it missing the case ID? No.
 
+### For ACMS PACER
+
+- Go [here](https://ca2-showdoc.azurewebsites.us/23-7222), Do you see a button at the top of the page? - Yes.
+
+   - Do you see a notification that the page was uploaded to the RECAP Archive? - Yes.
+   - Click the button. Do you see an option to ① create alert ② search this docket ③ view this docket ④ refresh RECAP links? - Yes & Yes & Yes & Yes.
+
+
+1. Click the ③ view this docket option to go to CourtListener for the Docket. Does the link work? - Yes.
+
+
+1. Click the ④ refresh RECAP links option. were the RECAP icons removed from the page? did a spinner appear next to the button? - Yes & Yes.
+
+   - Did the RECAP icons appear after a few seconds? - Yes.
+
+1. Click document number "17" to load an attachment page. 
+
+   - Did you get a notification saying the attachment page was uploaded to the RECAP Archive? - Yes.
+   - Do you see the RECAP icon next for attachment 1? - Yes. 
+
+1. Click attachment 1 to go to the receipt page. Do you see the notification that the document is available? - Yes.
+
+1. Configure your RECAP options to use Layer style links, then click the "Accept Charges and Retrieve" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
+
+               Save as 2d-Cir._23-7222_17_1.pdf
+
+    Is it? - Yes.
+
+1. Go back to the Case Summary, and click entry 18 to load the receipt page. Do you see the notification that the document is available? - Yes.
+
+1. Click the "Accept Charges and Retrieve" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
+
+               Save as 2d-Cir._23-7222_18_0.pdf
+
+    Is it? - Yes.
 
 ## Uploads
 
