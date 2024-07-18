@@ -20,6 +20,14 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. If you click the extension's icon, are there two buttons with icons at the bottom right of the popup? Yes.
 
+## Banner on login pages
+
+1. Access this [login page](https://pacer.login.uscourts.gov/csologin/login.jsf) while logged out, do you see a banner with a "Learn more" button? Yes.
+
+1. Go [Here](https://pacer.psc.uscourts.gov/pscof/login.xhtml) while logged out, do you see a banner with a "Learn More" button? Yes.
+
+1. Access the "Manage My Account" page and log in using your credentials, locate the section labeled "Usage" within your account dashboard, find the option for "View Detailed Transactions" and click on it. Do you see a banner with a learn more button? No. 
+
 ## Checking for documents
 
 1. Is there any notification about available documents on [this page when you're logged out][docket report] - No
