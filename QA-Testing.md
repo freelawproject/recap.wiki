@@ -20,7 +20,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. If you click the extension's icon, are there two buttons with icons at the bottom right of the popup? Yes.
 
-## Banner on login pages
+## Banner on login pages (optional)
 
 1. Access this [login page](https://pacer.login.uscourts.gov/csologin/login.jsf) while logged out, do you see a banner with a "Learn more" button? Yes.
 
