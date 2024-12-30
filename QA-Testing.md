@@ -92,6 +92,11 @@ This document lists a variety of manual tests that should be performed to ensure
 
    Does it? - Yes.
 
+1. Click [this link][show_doc]. Acknowledge the warning message. Then, uncheck document #8 checkbox and click the "View Document" button:
+
+    - Do you see a warning saying the extension won't upload the document? - No.
+    - Do you see the notification that the document is available? - Yes.
+
 ### For Appellate Court PACER
 
 1. Go [here][appellate general docket] while logged in, do you have permission to file a document?
@@ -142,6 +147,11 @@ This document lists a variety of manual tests that should be performed to ensure
     
     Is it? - Yes. 
     Is it missing the case ID? No.
+
+1. Click [this link](https://ecf.cafc.uscourts.gov/n/beam/servlet/TransportRoom?servlet=ShowDoc/01302439867&caseId=22572). Acknowledge the warning message. Then, uncheck document #2 checkbox and click the "View Document" button:
+
+    - Do you see a warning saying the extension won't upload the document? - No.
+    - Do you see the notification that the document is available? - Yes.
 
 ### For ACMS PACER
 
