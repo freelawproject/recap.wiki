@@ -175,7 +175,7 @@ This document lists a variety of manual tests that should be performed to ensure
 
 1. Click attachment 1 to go to the receipt page. Do you see the notification that the document is available? - Yes.
 
-1. Configure your RECAP options to use Layer style links, then click the "Accept Charges and Retrieve" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
+1. Configure your RECAP options to use Lawyer style links, then click the "Accept Charges and Retrieve" button. In the upper left corner you should see a button to download the item. The title of the link should be something like:
 
                Save as 2d-Cir._23-7222_17_1.pdf
 
